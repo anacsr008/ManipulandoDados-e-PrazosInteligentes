@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff; 
+    color: #444; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+    top: 20px;
+}
+
+h2, h3 {
+    color: #fb5789;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #ff98af;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ffdae9;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #ff85a1;
+}
+
+
+label[for="select-urgencia"], 
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #fa5385;
+    font-size: 0.9rem;
+}
+
+#select-urgencia {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px; 
+    border: 1px solid #ffdae9;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #ff5eac;
+    font-size: 1rem;
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ff85a1' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+#select-urgencia:focus {
+    border-color: #ff85a1;
+    box-shadow: 0 0 5px rgba(246, 93, 129, 0.3);
+}
+
+#select-urgencia option {
+    background-color: #ffffff;
+    color: #fc4985cc;
+    padding: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff5c8d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #ff85a1;
+}
+
+#ticket-resultado {
+    border-left: 5px solid #ff5c8d;
+}
+
+#ticket-resultado p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+mark {
+    background-color: #ffdae9;
+    color: #d63384;
+    padding:3px;
+    border-radius: 4px;
+}
+
+.footer {
+    background-color: #ffffff; 
+    padding: 10px;
+    margin-top: auto; 
+}
+
+.footer-bottom {
+    color: #ff85a1;
+    text-align: center;
+    padding-top: 10px;
+    border-top: 2px solid #ffdae9;
+    font-size: 0.9rem;
+}
